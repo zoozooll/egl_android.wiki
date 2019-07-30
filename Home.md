@@ -1,2 +1,2 @@
-Android EGL api处理流程如下：
+[生命周期以及处理流程](https://github.com/zoozooll/egl_android/wiki/Android-EGL-Library)
 
