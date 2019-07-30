@@ -78,3 +78,6 @@ EGL是运行OpenGL的环境库，目前支持Open GL的有
 
 `eglTerminate(mEglDisplay)`
 销毁EGLDisplay对象。EGL流程结束
+
+所有的流程都在下图的流程中
+![EGL](https://github.com/zoozooll/egl_android/blob/master/docs/EGL.svg)
